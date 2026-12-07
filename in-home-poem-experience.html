@@ -965,6 +965,13 @@
   .stat-num { font-family: var(--serif); font-size: clamp(5rem, 10vw, 8rem); font-weight: 300; color: var(--gold); line-height: 1; margin-bottom: 1.5rem; }
   .stat-text { font-family: var(--serif); font-size: 1.5rem; font-style: italic; color: var(--dark); max-width: 640px; margin: 0 auto 1rem; line-height: 1.4; }
   .stat-note { font-size: 0.7rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); }
+  .ih-video { background: var(--dark-mid); padding: 7rem 3rem; }
+  .ih-video-inner { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center; }
+  .ih-video-text .section-headline { text-align: left; margin-bottom: 1.2rem; }
+  .ih-video-text p:not(.section-eyebrow) { color: var(--text-light); font-size: 1rem; line-height: 1.9; }
+  .ih-video-frame { aspect-ratio: 9 / 16; max-width: 340px; width: 100%; justify-self: center; border: 1px solid #3A3428; }
+  .ih-video-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+  @media (max-width: 900px) { .ih-video { padding: 5rem 1.5rem; } .ih-video-inner { grid-template-columns: 1fr; gap: 2.5rem; } .ih-video-text { text-align: center; } .ih-video-text .section-headline { text-align: center; } .ih-video-text .section-divider { margin: 0 auto 2rem !important; } }
   .inquiry-inner .btn-primary { align-self: center; }
   .ih-grid { grid-template-columns: repeat(3, 1fr); max-width: 1000px; gap: 2.5rem 2rem; }
   .steps .clients-note a { text-decoration: none; border-bottom: 1px solid rgba(212,175,120,0.4); }
@@ -1045,6 +1052,21 @@
   <p class="clients-note fade-in" style="color: var(--text-light);">
     <a href="/poem-submissions.html" style="color: var(--gold-light);">See what your guests see &rarr;</a>
   </p>
+</section>
+
+<!-- VIDEO -->
+<section class="ih-video">
+  <div class="ih-video-inner">
+    <div class="ih-video-text fade-in">
+      <p class="section-eyebrow">See It in Action</p>
+      <div class="section-divider" style="margin: 0 0 2rem;"></div>
+      <h2 class="section-headline">Turn Stays Into Stories</h2>
+      <p>A short look at how a personal poem sparks emotion, reviews and word of mouth for the homes that offer it.</p>
+    </div>
+    <div class="ih-video-frame fade-in">
+      <iframe src="https://www.youtube-nocookie.com/embed/HLtQcWdn77Q" title="Turn Stays Into Stories: Concierge Poetry That Sparks Emotion, Reviews and Word of Mouth" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
 </section>
 
 <!-- PROOF -->
