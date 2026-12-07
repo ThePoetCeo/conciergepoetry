@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Concierge Poetry — Hospitality That Feels Human Again</title>
+<title>Concierge Poetry · Bespoke Poetry for Luxury Hospitality, Brands and Events</title>
+<meta name="description" content="Concierge Poetry brings bespoke, personalized poetry to luxury hotels, private residences, wellness retreats, brands and celebrations. Live typewriter poetry, in-home poem experiences, private sessions and commissioned verse by Ryan Ashley.">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -649,50 +650,253 @@
       padding: 5rem 1.5rem;
     }
   }
+
+  /* PROOF STRIP */
+  .proof-strip {
+    background: var(--dark-mid);
+    border-top: 1px solid #2A2520;
+    border-bottom: 1px solid #2A2520;
+    padding: 2.2rem 3rem;
+    text-align: center;
+  }
+  .proof-strip p {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.25rem;
+    color: var(--gold-pale);
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.5;
+  }
+  .proof-strip .proof-names {
+    font-family: var(--sans);
+    font-style: normal;
+    font-size: 0.68rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-top: 0.9rem;
+  }
+
+  .services-grid.four { grid-template-columns: repeat(2, 1fr); max-width: 1000px; }
+  .service-for {
+    margin-top: 1.4rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    line-height: 1.7;
+  }
+
+  /* AUDIENCE */
+  .audience { background: var(--cream); color: var(--dark); padding: 7rem 3rem; }
+  .audience .section-headline { color: var(--dark); font-style: italic; }
+  .audience-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.5rem;
+    max-width: 1150px;
+    margin: 0 auto;
+  }
+  .audience-item { border-top: 1px solid var(--gold); padding-top: 1.4rem; }
+  .audience-item h3 {
+    font-family: var(--serif);
+    font-size: 1.35rem;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 0.6rem;
+    line-height: 1.25;
+  }
+  .audience-item p { font-size: 0.88rem; color: #4A4035; line-height: 1.7; }
+
+  /* STEPS */
+  .steps { background: var(--dark); padding: 7rem 3rem; }
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .step-num {
+    font-family: var(--serif);
+    font-size: 2.4rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--gold-light);
+    margin-bottom: 0.8rem;
+  }
+  .step h3 {
+    font-family: var(--serif);
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--cream);
+    margin-bottom: 0.6rem;
+  }
+  .step p { font-size: 0.88rem; color: var(--text-light); line-height: 1.8; }
+
+  /* CLIENT WALL */
+  .clients { background: var(--dark-mid); padding: 8rem 3rem; }
+  .client-groups {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem 2.5rem;
+    max-width: 1150px;
+    margin: 0 auto;
+  }
+  .client-group h3 {
+    font-size: 0.62rem;
+    font-weight: 400;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid #3A3428;
+  }
+  .client-group ul { list-style: none; }
+  .client-group li {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--cream);
+    line-height: 1.3;
+    margin-bottom: 0.7rem;
+  }
+  .clients-note {
+    text-align: center;
+    margin-top: 4rem;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--text-light);
+  }
+
+  /* SELECTED WORK */
+  .work { background: var(--dark); padding: 8rem 3rem; }
+  .work-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem 1.5rem;
+    max-width: 1150px;
+    margin: 0 auto;
+  }
+  .work-card { text-decoration: none; color: inherit; display: block; }
+  .work-card.featured { grid-column: 1 / 3; grid-row: 1 / 3; display: flex; flex-direction: column; }
+  .work-thumb { position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: var(--dark-surface); }
+  .work-card.featured .work-thumb { aspect-ratio: auto; flex: 1; min-height: 300px; }
+  .work-thumb img {
+    width: 100%; height: 100%; object-fit: cover;
+    filter: brightness(0.7) sepia(0.15);
+    transition: transform 0.6s ease, filter 0.6s ease;
+  }
+  .work-card:hover .work-thumb img { transform: scale(1.04); filter: brightness(0.9); }
+  .play {
+    position: absolute; top: 50%; left: 50%;
+    width: 56px; height: 56px; margin: -28px 0 0 -28px;
+    border: 1px solid var(--gold-light); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(14,13,11,0.45);
+  }
+  .play::after {
+    content: ''; margin-left: 4px;
+    border-left: 14px solid var(--gold-light);
+    border-top: 9px solid transparent; border-bottom: 9px solid transparent;
+  }
+  .work-meta { padding-top: 0.9rem; }
+  .work-meta h3 { font-family: var(--serif); font-size: 1.2rem; font-weight: 400; color: var(--cream); line-height: 1.3; }
+  .work-meta p { font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-top: 0.3rem; }
+  .work-book {
+    text-align: center; margin-top: 4rem;
+    font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--text-light);
+  }
+  .work-book a { color: var(--gold-light); }
+
+  .cred-body + .cred-body { margin-top: -1.5rem; }
+
+  .form-field select {
+    background: var(--dark-surface);
+    border: 1px solid #3A3428;
+    border-radius: 0;
+    color: var(--cream);
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    font-weight: 300;
+    padding: 0.85rem 1rem;
+    outline: none;
+    width: 100%;
+    appearance: none;
+  }
+  .form-field select:focus { border-color: var(--gold); }
+
+  .nav-gift { color: var(--gold-light) !important; }
+  .footer-gift { margin-top: 0.5rem; }
+  .footer-gift a { color: var(--gold-light) !important; }
+
+  @media (max-width: 900px) {
+    .proof-strip { padding: 2rem 1.5rem; }
+    .services-grid.four { grid-template-columns: 1fr; }
+    .audience, .steps, .clients, .work { padding: 5rem 1.5rem; }
+    .audience-grid { grid-template-columns: 1fr 1fr; }
+    .steps-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .client-groups { grid-template-columns: 1fr 1fr; gap: 2.5rem 1.5rem; }
+    .work-grid { grid-template-columns: 1fr; }
+    .work-card.featured { grid-column: auto; grid-row: auto; }
+    .work-card.featured .work-thumb { flex: none; min-height: 0; aspect-ratio: 16 / 9; }
+  }
 </style>
 </head>
 <body>
 
 <!-- NAV -->
 <nav>
-  <a href="#" class="nav-logo">Concierge Poetry</a>
+  <a href="/" class="nav-logo">Concierge Poetry</a>
   <ul class="nav-links">
-    <li><a href="#services">Services</a></li>
+    <li><a href="#services">Experiences</a></li>
+    <li><a href="#clients">Clients</a></li>
+    <li><a href="#work">Work</a></li>
     <li><a href="#credibility">About</a></li>
     <li><a href="#inquiry">Inquire</a></li>
+    <li><a href="https://thepoettree.shop" class="nav-gift">Gift a Poem</a></li>
   </ul>
 </nav>
 
 <!-- HERO -->
 <section class="hero">
   <div class="hero-image-side">
-    <img src="210515369928368126.png" alt="Ryan Ashley at Ferragamo with typewriter">
+    <img src="hero.jpg" alt="Ryan Ashley seated at a vintage typewriter beside an A Poem For You sign">
     <div class="hero-image-overlay"></div>
   </div>
   <div class="hero-content">
-    <p class="hero-eyebrow">Concierge Poetry &nbsp;&middot;&nbsp; Est. San Diego, CA</p>
+    <p class="hero-eyebrow">Concierge Poetry &nbsp;&middot;&nbsp; By Ryan Ashley</p>
     <h1 class="hero-headline">
-      Hospitality That<br>
-      Feels <em>Human</em><br>
-      Again
+      The Art of the<br>
+      <em>Personal</em> Poem
     </h1>
     <p class="hero-sub">
-      Personalized poetry experiences for hotels, resorts, retreats, and short-term rentals that create emotional connection, memorable guest experiences, and lasting keepsakes.
+      Bespoke poetry for luxury hotels, private residences, brands and celebrations. One guest, one story, one poem written only for them.
     </p>
-    <a href="#inquiry" class="btn-primary">Inquire About a Collaboration</a>
+    <a href="#inquiry" class="btn-primary">Begin a Conversation</a>
   </div>
+</section>
+
+<!-- PROOF STRIP -->
+<section class="proof-strip">
+  <p>From the NFL Team Owners Meeting to the Cr&eacute;ateurs Design Awards in Paris, poetry written for the people in the room.</p>
+  <p class="proof-names">The Ritz-Carlton &nbsp;&middot;&nbsp; St. Regis &nbsp;&middot;&nbsp; Louis Vuitton &nbsp;&middot;&nbsp; Ferragamo &nbsp;&middot;&nbsp; Soho House &nbsp;&middot;&nbsp; Kimpton</p>
 </section>
 
 <!-- PROBLEM -->
 <section class="problem">
   <div class="fade-in">
-    <p class="problem-eyebrow">The Gap Nobody Is Talking About</p>
+    <p class="problem-eyebrow">Why Poetry</p>
     <div class="section-divider"></div>
     <h2 class="problem-headline">
       Most stays are well designed.<br>Few are deeply remembered.
     </h2>
     <p class="problem-body">
-      Guests remember how a place made them feel. Concierge Poetry transforms a fleeting stay into a personal keepsake through bespoke poetry inspired by each guest's experience. Not a amenity. A moment they carry home.
+      Guests remember how a place made them feel. Concierge Poetry turns a fleeting stay, event or launch into a personal keepsake, written by a real poet for each guest. Not an amenity. A moment they carry home.
     </p>
   </div>
 </section>
@@ -700,62 +904,245 @@
 <!-- SERVICES -->
 <section class="services" id="services">
   <div class="section-header fade-in">
-    <p class="section-eyebrow">What We Offer</p>
+    <p class="section-eyebrow">Our Experiences</p>
     <div class="section-divider"></div>
-    <h2 class="section-headline">The Experience</h2>
+    <h2 class="section-headline">Four Ways to Bring Poetry to Your Guests</h2>
   </div>
-  <div class="services-grid">
+  <div class="services-grid four">
     <div class="service-card fade-in">
       <p class="service-num">01</p>
-      <h3 class="service-title">In-Room QR Poetry</h3>
+      <h3 class="service-title">Live Poetry Experiences</h3>
       <p class="service-body">
-        Guests scan a QR code and receive a personalized poem inspired by their stay. Written by a real human poet. Delivered to their inbox within 24 hours. Zero staff involvement.
+        An intimate moment amid the celebration. Seated at a vintage typewriter, I listen to each guest and compose an original poem on fine cotton paper, theirs to keep.
       </p>
+      <p class="service-for">For brand activations, galas, hotel evenings and private celebrations</p>
     </div>
     <div class="service-card fade-in">
       <p class="service-num">02</p>
-      <h3 class="service-title">Live Poetry Experiences</h3>
+      <h3 class="service-title">The In-Home Poem Experience</h3>
       <p class="service-body">
-        On-site typewriter poetry for hotels, events, retreats, and luxury activations. A poet in residence who becomes part of the memory of the evening.
+        A quiet luxury, waiting in every residence. A framed invitation in each home or guest room lets guests request a personalized poem during their stay or before they arrive. Delivered to their inbox, with no staff time required.
       </p>
+      <p class="service-for">For luxury rental collections, hotels and boutique stays</p>
     </div>
     <div class="service-card fade-in">
       <p class="service-num">03</p>
-      <h3 class="service-title">Guest Journey Poetry</h3>
+      <h3 class="service-title">Private Poetry Sessions</h3>
       <p class="service-body">
-        Custom poetry integrated into welcome amenities, guest books, checkout flows, and special occasions. Every touchpoint becomes a keepsake.
+        An unhurried 45 minutes for two, hosted at your property. Champagne, conversation and a poem composed just for them, ready to be woven into romance and wellness packages.
       </p>
+      <p class="service-for">For luxury hotels, resorts and wellness retreats</p>
+    </div>
+    <div class="service-card fade-in">
+      <p class="service-num">04</p>
+      <h3 class="service-title">Commissioned Poetry</h3>
+      <p class="service-body">
+        Poetry written in your brand's voice. Campaign verse, film narration, product stories, tribute pieces and personalized poems for gift boxes, crafted for screens, stationery and press.
+      </p>
+      <p class="service-for">For brands, PR agencies, travel companies and filmmakers</p>
     </div>
   </div>
+</section>
+
+<!-- AUDIENCE -->
+<section class="audience">
+  <div class="section-header fade-in">
+    <p class="section-eyebrow">Who We Serve</p>
+    <div class="section-divider"></div>
+    <h2 class="section-headline">Created for Places That Care How Guests Feel</h2>
+  </div>
+  <div class="audience-grid">
+    <div class="audience-item fade-in">
+      <h3>Hotels &amp; Resorts</h3>
+      <p>A signature experience your guests will not find anywhere else.</p>
+    </div>
+    <div class="audience-item fade-in">
+      <h3>Private Residences</h3>
+      <p>A thoughtful amenity, remembered long after checkout.</p>
+    </div>
+    <div class="audience-item fade-in">
+      <h3>Wellness Retreats</h3>
+      <p>A moment to be truly seen, heard and felt.</p>
+    </div>
+    <div class="audience-item fade-in">
+      <h3>Brands &amp; PR</h3>
+      <p>Activations and gift pieces that are shared and treasured.</p>
+    </div>
+    <div class="audience-item fade-in">
+      <h3>Private Celebrations</h3>
+      <p>A keepsake for every guest, from galas to holiday parties.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="steps">
+  <div class="section-header fade-in">
+    <p class="section-eyebrow">The Experience</p>
+    <div class="section-divider"></div>
+    <h2 class="section-headline">How It Works</h2>
+  </div>
+  <div class="steps-grid">
+    <div class="step fade-in">
+      <p class="step-num">i.</p>
+      <h3>We begin with your guests</h3>
+      <p>Tell me about your property, event or vision, and who you want to delight.</p>
+    </div>
+    <div class="step fade-in">
+      <p class="step-num">ii.</p>
+      <h3>We tailor every detail</h3>
+      <p>The setting, the stationery and the voice of the poems, all shaped around your brand.</p>
+    </div>
+    <div class="step fade-in">
+      <p class="step-num">iii.</p>
+      <h3>Your guests receive their poem</h3>
+      <p>Composed for them alone, in person or delivered with care.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="clients" id="clients">
+  <div class="section-header fade-in">
+    <p class="section-eyebrow">Clients &amp; Collaborations</p>
+    <div class="section-divider"></div>
+    <h2 class="section-headline">In Distinguished Company</h2>
+  </div>
+  <div class="client-groups">
+    <div class="client-group fade-in">
+      <h3>Hospitality</h3>
+      <ul>
+        <li>The Ritz-Carlton</li>
+        <li>St. Regis</li>
+        <li>Kimpton / IHG</li>
+        <li>Hyatt</li>
+        <li>Soho House</li>
+        <li>Vail Resorts</li>
+        <li>Base Private Members Club</li>
+      </ul>
+    </div>
+    <div class="client-group fade-in">
+      <h3>Luxury &amp; Fashion</h3>
+      <ul>
+        <li>Louis Vuitton</li>
+        <li>Ferragamo</li>
+        <li>Off-White</li>
+        <li>Anet Caviar</li>
+        <li>De La Terre Skincare</li>
+      </ul>
+    </div>
+    <div class="client-group fade-in">
+      <h3>Entertainment &amp; Sport</h3>
+      <ul>
+        <li>The NFL</li>
+        <li>Insomniac</li>
+        <li>AREA15</li>
+        <li>Cr&eacute;ateurs Design Awards</li>
+      </ul>
+    </div>
+    <div class="client-group fade-in">
+      <h3>Travel &amp; Technology</h3>
+      <ul>
+        <li>San Francisco Travel</li>
+        <li>EXP Journeys</li>
+        <li>Signal</li>
+        <li>Touchnote</li>
+      </ul>
+    </div>
+  </div>
+  <p class="clients-note fade-in">Along with boutique resorts, private clubs and celebrations around the world.</p>
+</section>
+
+<!-- SELECTED WORK -->
+<section class="work" id="work">
+  <div class="section-header fade-in">
+    <p class="section-eyebrow">Selected Work</p>
+    <div class="section-divider"></div>
+    <h2 class="section-headline">Poetry on Screen and in the Room</h2>
+  </div>
+  <div class="work-grid">
+    <a class="work-card featured fade-in" href="https://www.youtube.com/watch?v=dNlGoiDQZBA" target="_blank" rel="noopener">
+      <div class="work-thumb">
+        <img src="https://img.youtube.com/vi/dNlGoiDQZBA/hqdefault.jpg" alt="Concierge Poetry promotional film">
+        <span class="play"></span>
+      </div>
+      <div class="work-meta">
+        <h3>Concierge Poetry in Motion</h3>
+        <p>Watch the Experience</p>
+      </div>
+    </a>
+    <a class="work-card fade-in" href="https://www.youtube.com/watch?v=Vdv0a0r1Pqc" target="_blank" rel="noopener">
+      <div class="work-thumb">
+        <img src="https://img.youtube.com/vi/Vdv0a0r1Pqc/hqdefault.jpg" alt="Tribute to Virgil Abloh">
+        <span class="play"></span>
+      </div>
+      <div class="work-meta">
+        <h3>A Tribute to Virgil Abloh</h3>
+        <p>Cr&eacute;ateurs Design Awards, Paris</p>
+      </div>
+    </a>
+    <a class="work-card fade-in" href="https://vimeo.com/116313141" target="_blank" rel="noopener">
+      <div class="work-thumb">
+        <img src="typing.jpg" alt="Ryan Ashley typing a poem">
+        <span class="play"></span>
+      </div>
+      <div class="work-meta">
+        <h3>San Francisco Travel</h3>
+        <p>Year-long campaign at SFO</p>
+      </div>
+    </a>
+    <a class="work-card fade-in" href="https://www.youtube.com/watch?v=ClAC2YBwByE" target="_blank" rel="noopener">
+      <div class="work-thumb">
+        <img src="https://img.youtube.com/vi/ClAC2YBwByE/hqdefault.jpg" alt="AREA15 promotional film">
+        <span class="play"></span>
+      </div>
+      <div class="work-meta">
+        <h3>AREA15</h3>
+        <p>Promotional Film</p>
+      </div>
+    </a>
+    <a class="work-card fade-in" href="https://www.youtube.com/watch?v=I1EwOCI__Q4" target="_blank" rel="noopener">
+      <div class="work-thumb">
+        <img src="https://img.youtube.com/vi/I1EwOCI__Q4/hqdefault.jpg" alt="The impact of a bespoke poet at your event">
+        <span class="play"></span>
+      </div>
+      <div class="work-meta">
+        <h3>The Impact of Words</h3>
+        <p>A Bespoke Poet at Your Event</p>
+      </div>
+    </a>
+    <a class="work-card fade-in" href="https://www.youtube.com/playlist?list=PLWRdnZxbRzbAbLRbxsScSSUFJsZBjKNzj" target="_blank" rel="noopener">
+      <div class="work-thumb">
+        <img src="bottle.jpg" alt="A typewritten poem beside a glass bottle">
+        <span class="play"></span>
+      </div>
+      <div class="work-meta">
+        <h3>Words to Lift By</h3>
+        <p>53 Filmed Poem Readings</p>
+      </div>
+    </a>
+  </div>
+  <p class="work-book fade-in">Author of <a href="https://www.amazon.com/Words-Lift-Bob-Gold/dp/1951130502" target="_blank" rel="noopener"><em>Words to Lift By</em></a>, a published collection of personalized poems.</p>
 </section>
 
 <!-- CREDIBILITY -->
 <section class="credibility" id="credibility">
   <div class="cred-layout">
     <div class="cred-content fade-in">
-      <p class="section-eyebrow">The Poet Behind the Experience</p>
+      <p class="section-eyebrow">Meet the Poet</p>
       <div class="section-divider" style="margin: 0 0 2rem;"></div>
-      <h2 class="section-headline" style="font-family: var(--serif); font-size: clamp(1.8rem, 2.5vw, 2.4rem); font-weight: 300; color: var(--dark); margin-bottom: 1.5rem;">A decade of turning strangers into people who cry in the best way.</h2>
+      <h2 class="section-headline" style="font-family: var(--serif); font-size: clamp(1.8rem, 2.5vw, 2.4rem); font-weight: 300; color: var(--dark); margin-bottom: 1.5rem;">Every poem begins with listening.</h2>
       <p class="cred-body">
-        Ryan Ashley has created thousands of personalized poems for guests, brands, festivals, weddings, and luxury hospitality experiences across the country. His work has appeared inside some of the world's most discerning venues and events.
+        I'm Ryan Ashley. For 25 years I have written poetry for people, one person at a time, and I have spent over a decade in luxury hospitality. I know what makes a guest feel cared for.
       </p>
-      <p class="trusted-label">Trusted By</p>
-      <ul class="brand-list">
-        <li>Ritz-Carlton</li>
-        <li>St. Regis</li>
-        <li>Soho House</li>
-        <li>The Edition</li>
-        <li>Kimpton</li>
-        <li>The Standard</li>
-        <li>Ferragamo</li>
-        <li>Louis Vuitton</li>
-        <li>Vail Resorts</li>
-        <li>National Geographic</li>
-      </ul>
+      <p class="cred-body">
+        I call it emotional alchemy: listening closely, then giving people the words they could not quite find on their own. At III Points, I composed a personal poem for every performing artist, and many chose to share theirs with their followers. That is the feeling I bring to every property, brand and celebration.
+      </p>
+      <a href="#inquiry" class="btn-primary" style="color: var(--dark); border-color: var(--gold);">Work With Ryan</a>
     </div>
     <div class="cred-image-stack fade-in">
-      <img class="cred-img-main" src="4476285305212876331.png" alt="Ryan Ashley at outdoor poetry event">
-      <img class="cred-img-accent" src="58578543133085221.png" alt="Typewriter with Ferragamo poem">
+      <img class="cred-img-main" src="4476285305212876331.png" alt="Ryan Ashley at an outdoor poetry event">
+      <img class="cred-img-accent" src="58578543133085221.png" alt="Typewriter with a Ferragamo poem">
     </div>
   </div>
 </section>
@@ -773,20 +1160,20 @@
       <span class="photo-caption">Ferragamo &middot; Live Activation</span>
     </div>
     <div class="photo-cell">
-      <img src="4476285305212876331.png" alt="Outdoor poetry event">
-      <span class="photo-caption">Live Event</span>
+      <img src="event.jpg" alt="Ryan Ashley typing poems at an evening resort event">
+      <span class="photo-caption">Resort Evening</span>
     </div>
     <div class="photo-cell">
       <img src="58578543133085221.png" alt="Poem on typewriter">
       <span class="photo-caption">Bespoke Poem</span>
     </div>
     <div class="photo-cell">
-      <img src="2.png" alt="Concierge Poetry stationery">
-      <span class="photo-caption">Guest Stationery</span>
+      <img src="poem-stationery.jpg" alt="A Concierge Poetry poem on signature stationery" style="object-position: center 35%;">
+      <span class="photo-caption">Signature Stationery</span>
     </div>
     <div class="photo-cell">
-      <img src="4592.png" alt="QR code card">
-      <span class="photo-caption">In-Room QR Experience</span>
+      <img src="4592.png" alt="In-home poem QR invitation card">
+      <span class="photo-caption">In-Home Poem Experience</span>
     </div>
   </div>
 </section>
@@ -800,8 +1187,8 @@
         <div class="ornament-diamond"></div>
         <div class="ornament-line"></div>
       </div>
-      <h2 class="inquiry-headline">Let's Create Something<br>Your Guests Will Never Forget</h2>
-      <p class="inquiry-sub">Submit your vision. We'll craft an experience tailored to your property and guests.</p>
+      <h2 class="inquiry-headline">Let Us Create Something<br>Your Guests Will Never Forget</h2>
+      <p class="inquiry-sub">Share a few details and I will respond personally.</p>
     </div>
 
     <form class="inquiry-form fade-in" id="contactForm" action="https://formspree.io/f/mrerpkvo" method="POST">
@@ -815,13 +1202,30 @@
           <input type="email" id="email" name="email" placeholder="you@property.com" required>
         </div>
       </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="property">Property or Company</label>
+          <input type="text" id="property" name="property" placeholder="Hotel, residence collection, brand...">
+        </div>
+        <div class="form-field">
+          <label for="date">Preferred Date</label>
+          <input type="text" id="date" name="date" placeholder="If you have one in mind">
+        </div>
+      </div>
       <div class="form-field">
-        <label for="property">Property or Brand</label>
-        <input type="text" id="property" name="property" placeholder="Hotel, resort, STR portfolio, brand...">
+        <label for="experience">Experience of Interest</label>
+        <select id="experience" name="experience">
+          <option value="Live Poetry Experience">Live Poetry Experience</option>
+          <option value="In-Home Poem Experience">In-Home Poem Experience</option>
+          <option value="Private Poetry Sessions">Private Poetry Sessions</option>
+          <option value="Commissioned Poetry">Commissioned Poetry</option>
+          <option value="Brand and PR Gifting">Brand and PR Gifting</option>
+          <option value="Other">Something else</option>
+        </select>
       </div>
       <div class="form-field">
         <label for="message">Tell Us About Your Vision</label>
-        <textarea id="message" name="message" rows="5" placeholder="What are you envisioning? What kind of experience do you want to create for your guests?"></textarea>
+        <textarea id="message" name="message" rows="5" placeholder="Your guests, your space, and the moment you would like to create."></textarea>
       </div>
       <div class="form-submit">
         <button type="submit" class="btn-primary">Send Inquiry</button>
@@ -830,7 +1234,7 @@
     </form>
 
     <div class="form-success" id="formSuccess">
-      <p>"Something about to be written just for you."</p>
+      <p>"Something is about to be written just for you."</p>
       <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 1rem; font-family: var(--sans); font-style: normal;">We'll be in touch within 24 hours.</p>
     </div>
   </div>
@@ -840,11 +1244,12 @@
 <footer>
   <div>
     <p class="footer-brand">Concierge Poetry</p>
-    <p class="footer-tagline">Poetic moments, at your service</p>
+    <p class="footer-tagline">Poetic moments, at your service &nbsp;&middot;&nbsp; By The Poet Tree</p>
   </div>
   <div class="footer-contact">
     <p><a href="mailto:poet@conciergepoetry.com">poet@conciergepoetry.com</a></p>
     <p><a href="tel:6198278917">619-827-8917</a></p>
+    <p class="footer-gift"><a href="https://thepoettree.shop">Send a poem as a gift &rarr;</a></p>
     <p style="margin-top: 0.5rem;">San Diego Born &nbsp;&middot;&nbsp; Global Reach</p>
     <p style="margin-top: 0.25rem; font-size: 0.7rem; color: #4A4035;">Copyright 2026 &nbsp;&middot;&nbsp; Concierge Poetry</p>
   </div>
