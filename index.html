@@ -51,6 +51,10 @@
           "name": "Palm Springs"
         },
         {
+          "@type": "AdministrativeArea",
+          "name": "Orange County"
+        },
+        {
           "@type": "City",
           "name": "Miami"
         },
@@ -153,6 +157,8 @@
   ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -1015,6 +1021,9 @@
   .related { margin-top: 1rem; }
   .related a { color: var(--gold-light); }
 </style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
 
@@ -1035,7 +1044,7 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-image-side">
-    <img src="hero.jpg" alt="Live typewriter poet Ryan Ashley, event entertainment and guest experiences by Concierge Poetry">
+    <img fetchpriority="high" src="hero.jpg" alt="Live typewriter poet Ryan Ashley, event entertainment and guest experiences by Concierge Poetry">
     <div class="hero-image-overlay"></div>
   </div>
   <div class="hero-content">
@@ -1241,7 +1250,7 @@
   <div class="work-grid">
     <a class="work-card featured fade-in" href="https://www.youtube.com/watch?v=dNlGoiDQZBA" target="_blank" rel="noopener">
       <div class="work-thumb">
-        <img src="https://img.youtube.com/vi/dNlGoiDQZBA/hqdefault.jpg" alt="Concierge Poetry promotional film">
+        <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/dNlGoiDQZBA/hqdefault.jpg" alt="Concierge Poetry promotional film">
         <span class="play"></span>
       </div>
       <div class="work-meta">
@@ -1251,7 +1260,7 @@
     </a>
     <a class="work-card fade-in" href="https://www.youtube.com/watch?v=Vdv0a0r1Pqc" target="_blank" rel="noopener">
       <div class="work-thumb">
-        <img src="https://img.youtube.com/vi/Vdv0a0r1Pqc/hqdefault.jpg" alt="Tribute to Virgil Abloh">
+        <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/Vdv0a0r1Pqc/hqdefault.jpg" alt="Tribute to Virgil Abloh">
         <span class="play"></span>
       </div>
       <div class="work-meta">
@@ -1261,7 +1270,7 @@
     </a>
     <a class="work-card fade-in" href="https://vimeo.com/116313141" target="_blank" rel="noopener">
       <div class="work-thumb">
-        <img src="typing.jpg" alt="Ryan Ashley typing a poem">
+        <img loading="lazy" decoding="async" src="typing.jpg" alt="Ryan Ashley typing a poem">
         <span class="play"></span>
       </div>
       <div class="work-meta">
@@ -1271,7 +1280,7 @@
     </a>
     <a class="work-card fade-in" href="https://www.youtube.com/watch?v=ClAC2YBwByE" target="_blank" rel="noopener">
       <div class="work-thumb">
-        <img src="https://img.youtube.com/vi/ClAC2YBwByE/hqdefault.jpg" alt="AREA15 promotional film">
+        <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/ClAC2YBwByE/hqdefault.jpg" alt="AREA15 promotional film">
         <span class="play"></span>
       </div>
       <div class="work-meta">
@@ -1281,7 +1290,7 @@
     </a>
     <a class="work-card fade-in" href="https://www.youtube.com/watch?v=I1EwOCI__Q4" target="_blank" rel="noopener">
       <div class="work-thumb">
-        <img src="https://img.youtube.com/vi/I1EwOCI__Q4/hqdefault.jpg" alt="The impact of a bespoke poet at your event">
+        <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/I1EwOCI__Q4/hqdefault.jpg" alt="The impact of a bespoke poet at your event">
         <span class="play"></span>
       </div>
       <div class="work-meta">
@@ -1291,7 +1300,7 @@
     </a>
     <a class="work-card fade-in" href="https://www.youtube.com/playlist?list=PLWRdnZxbRzbAbLRbxsScSSUFJsZBjKNzj" target="_blank" rel="noopener">
       <div class="work-thumb">
-        <img src="bottle.jpg" alt="A typewritten poem beside a glass bottle">
+        <img loading="lazy" decoding="async" src="bottle.jpg" alt="A typewritten poem beside a glass bottle">
         <span class="play"></span>
       </div>
       <div class="work-meta">
@@ -1319,8 +1328,8 @@
       <a href="#inquiry" class="btn-primary" style="color: var(--dark); border-color: var(--gold);">Work With Ryan</a>
     </div>
     <div class="cred-image-stack fade-in">
-      <img class="cred-img-main" src="4476285305212876331.png" alt="Typewriter poet entertaining guests at an outdoor luxury event">
-      <img class="cred-img-accent" src="58578543133085221.png" alt="Typewriter with a Ferragamo poem">
+      <img loading="lazy" decoding="async" class="cred-img-main" src="typewriter-poet-outdoor-event.jpg" alt="Typewriter poet entertaining guests at an outdoor luxury event">
+      <img loading="lazy" decoding="async" class="cred-img-accent" src="custom-poem-vintage-typewriter.jpg" alt="Typewriter with a Ferragamo poem">
     </div>
   </div>
 </section>
@@ -1354,23 +1363,23 @@
   </div>
   <div class="photos-grid">
     <div class="photo-cell tall">
-      <img src="210515369928368126.png" alt="Live typewriter poet Ryan Ashley writing custom poems at a Ferragamo brand activation">
+      <img loading="lazy" decoding="async" src="typewriter-poet-ferragamo-activation.jpg" alt="Live typewriter poet Ryan Ashley writing custom poems at a Ferragamo brand activation">
       <span class="photo-caption">Ferragamo &middot; Live Activation</span>
     </div>
     <div class="photo-cell">
-      <img src="event.jpg" alt="Ryan Ashley typing poems at an evening resort event">
+      <img loading="lazy" decoding="async" src="event.jpg" alt="Ryan Ashley typing poems at an evening resort event">
       <span class="photo-caption">Resort Evening</span>
     </div>
     <div class="photo-cell">
-      <img src="58578543133085221.png" alt="Custom poem on a vintage typewriter, a live event keepsake">
+      <img loading="lazy" decoding="async" src="custom-poem-vintage-typewriter.jpg" alt="Custom poem on a vintage typewriter, a live event keepsake">
       <span class="photo-caption">Bespoke Poem</span>
     </div>
     <div class="photo-cell">
-      <img src="poem-stationery.jpg" alt="A Concierge Poetry poem on signature stationery" style="object-position: center 35%;">
+      <img loading="lazy" decoding="async" src="poem-stationery.jpg" alt="A Concierge Poetry poem on signature stationery" style="object-position: center 35%;">
       <span class="photo-caption">Signature Stationery</span>
     </div>
     <div class="photo-cell">
-      <img src="4592.png" alt="In-home poem QR invitation card">
+      <img loading="lazy" decoding="async" src="in-home-poem-qr-card.jpg" alt="In-home poem QR invitation card">
       <span class="photo-caption">In-Home Poem Experience</span>
     </div>
   </div>

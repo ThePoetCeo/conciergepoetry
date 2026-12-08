@@ -102,6 +102,8 @@
   ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -988,6 +990,9 @@
   .related { margin-top: 1rem; }
   .related a { color: var(--gold-light); }
 </style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
 
@@ -1008,7 +1013,7 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-image-side">
-    <img src="/poem-stationery.jpg" alt="A personalized Concierge Poetry poem on signature stationery, delivered to a rental guest" style="object-position: center 30%;">
+    <img fetchpriority="high" src="/poem-stationery.jpg" alt="A personalized Concierge Poetry poem on signature stationery, delivered to a rental guest" style="object-position: center 30%;">
     <div class="hero-image-overlay"></div>
   </div>
   <div class="hero-content">
@@ -1137,9 +1142,9 @@
     </div>
 
     <div class="ee-photos fade-in">
-      <img src="/4592.png" alt="Framed in-home poem invitation card with QR code for rental guests">
-      <img src="/poem-stationery.jpg" alt="A personalized poem on Concierge Poetry stationery">
-      <img src="/58578543133085221.png" alt="A handwritten-signed personalized poem keepsake">
+      <img loading="lazy" decoding="async" src="/in-home-poem-qr-card.jpg" alt="Framed in-home poem invitation card with QR code for rental guests">
+      <img loading="lazy" decoding="async" src="/poem-stationery.jpg" alt="A personalized poem on Concierge Poetry stationery">
+      <img loading="lazy" decoding="async" src="/custom-poem-vintage-typewriter.jpg" alt="A handwritten-signed personalized poem keepsake">
     </div>
 
     <div class="ee-block fade-in">
