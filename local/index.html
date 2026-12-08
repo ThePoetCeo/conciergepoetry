@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A Poem Written Just For You | The Poet Tree</title>
+<meta name="description" content="Tell me a story, a name or a feeling, and I will write you an original poem. Pay what you want from $10, or choose $20, $40, $50 or a poem in a bottle.">
+<meta property="og:title" content="A Poem Written Just For You">
+<meta property="og:description" content="Share a story, a person or a feeling. I'll write you an original poem. From $20, or pay what you want.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arapey:ital@0;1&family=Martian+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#E6D8BE; --panel:#F4ECDC; --cream:#0B3A57; --muted:#3D6178;
+    --gold:#14587E; --line:rgba(11,58,87,.22); --onAccent:#F4ECDC;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg) radial-gradient(ellipse at top,#EFE5D1 0%,var(--bg) 70%) no-repeat;color:var(--cream)}
+  body{font-family:"Martian Mono",ui-monospace,monospace;font-weight:400;font-size:14px;line-height:1.7}
+  .wrap{max-width:620px;margin:0 auto;padding:48px 22px 64px}
+  .brand{text-align:center;font-family:"Arapey",Georgia,serif;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:var(--muted)}
+  h1{font-family:"Arapey",Georgia,serif;font-weight:400;text-align:center;font-size:clamp(40px,9vw,60px);line-height:1.05;margin:18px 0 16px}
+  h1 em{color:var(--gold)}
+  .lede{text-align:center;color:var(--muted);max-width:480px;margin:0 auto}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:36px 0 40px;text-align:center}
+  .steps div{border:1px solid var(--line);padding:16px 8px}
+  .steps b{display:block;font-family:"Arapey",serif;font-style:italic;color:var(--gold);font-size:26px;font-weight:400}
+  .steps span{font-size:11.5px;color:var(--muted);line-height:1.5;display:block}
+  form{border-top:1px solid var(--line);padding-top:32px}
+  h2{font-family:"Arapey",serif;font-weight:400;font-size:30px;margin:0 0 22px;text-align:center}
+  h2 em{color:var(--gold)}
+  label{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+  label small{text-transform:none;letter-spacing:0;opacity:.75}
+  input,select,textarea{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--cream);font:inherit;font-size:16px;padding:13px 14px;border-radius:0;-webkit-appearance:none;appearance:none}
+  textarea{min-height:150px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+  select{background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .choices{display:grid;gap:10px}
+  .choice{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);padding:14px;cursor:pointer;text-transform:none;letter-spacing:0;color:var(--cream);font-size:13px;margin:0}
+  .choice input{width:18px;height:18px;padding:0;margin-top:3px;flex:none;border-radius:50%;border:1px solid var(--gold)}
+  .choice input:checked{background:var(--gold);box-shadow:inset 0 0 0 3px var(--panel)}
+  .choice span small{display:block;color:var(--muted);font-size:11.5px}
+  .gold{color:var(--gold);font-style:normal}
+  .prices{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .price{margin:0;cursor:pointer;text-transform:none;letter-spacing:0}
+  .price input{position:absolute;opacity:0;width:1px;height:1px}
+  .price span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:64px;border:1px solid var(--line);font-family:"Arapey",serif;font-size:24px;color:var(--cream);line-height:1.1;padding:6px}
+  .price:last-child span{font-size:15px;font-style:italic}
+  .price input:checked + span{border-color:var(--gold);color:var(--onAccent);background:var(--gold)}
+  .price input:focus-visible + span{outline:2px solid var(--gold);outline-offset:2px}
+  .note{text-align:center;color:var(--muted);font-size:12px;margin:16px 0 0}
+  .pwyf{margin:30px 0 0;padding:18px;border:1px dashed rgba(20,88,126,.5);text-align:center;font-size:13px}
+  .pwyf strong{font-family:"Arapey",serif;font-style:italic;font-weight:400;color:var(--gold);font-size:22px;display:block}
+  button{margin-top:28px;width:100%;background:var(--gold);color:var(--onAccent);border:1px solid var(--cream);padding:16px;font:inherit;font-size:14px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+  button:hover{background:var(--cream);border-color:var(--cream);color:var(--onAccent)}
+  button:disabled{opacity:.5;cursor:wait}
+  .examples{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 40px}
+  .examples figure{margin:0;background:var(--panel);border:1px solid var(--line)}
+  .examples img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+  .examples figcaption{font-size:11.5px;text-align:center;padding:8px;color:var(--muted)}
+  .examples figure.wide{grid-column:1/-1}
+  .examples figure.wide img{aspect-ratio:3/2}
+  .ex-title{font-family:"Arapey",serif;font-weight:400;font-size:30px;text-align:center;margin:0 0 18px}
+  .ex-title em{color:var(--gold)}
+  .hp{position:absolute;left:-9999px}
+  .wave{display:block;margin:0 auto 6px;width:120px;height:14px}
+  .bottle{border-color:var(--gold)!important;background:var(--panel)}
+  .thanks{display:none;text-align:center;padding:40px 0}
+  .thanks h2{font-size:40px}
+  .total{font-family:"Arapey",serif;font-size:44px;color:var(--gold);margin:22px 0 6px}
+  .pay{display:block;margin:18px auto 0;max-width:320px;background:var(--gold);color:var(--onAccent);text-decoration:none;padding:16px;letter-spacing:.12em;text-transform:uppercase;font-size:14px}
+  .pay:hover{background:var(--cream)}
+  .err{color:#9C3B2E;font-size:12px;margin-top:12px;text-align:center;min-height:1em}
+  footer{text-align:center;color:var(--muted);font-size:11.5px;margin-top:48px}
+  footer a{color:var(--gold)}
+  @media (max-width:480px){.row{grid-template-columns:1fr}.steps span{font-size:10.5px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <svg class="wave" viewBox="0 0 120 14" fill="none" stroke="#14587E" stroke-width="1.5" aria-hidden="true"><path d="M0 7 Q10 0 20 7 T40 7 T60 7 T80 7 T100 7 T120 7"/></svg>
+  <div class="brand">The Poet Tree &middot; Carlsbad</div>
+  <h1>A poem written<br><em>just for you</em></h1>
+  <p class="lede">Hi neighbor. I'm Ryan, a local poet. Tell me about someone you love, a moment you never want to forget, or a feeling you can't quite put into words, and I'll turn it into an original poem.</p>
+
+  <div class="steps">
+    <div><b>1</b><span>Share your story below</span></div>
+    <div><b>2</b><span>Pay securely with Venmo</span></div>
+    <div><b>3</b><span>Receive your handwritten poem</span></div>
+  </div>
+
+  <h2 class="ex-title">A few <em>examples</em></h2>
+  <div class="examples">
+    <figure class="wide"><img src="img/bottle.jpg" alt="A typed poem beside a glass bottle with a cork" loading="lazy"><figcaption>Poem in a bottle</figcaption></figure>
+    <figure><img src="img/keepsakes.jpg" alt="Typed poem cards on a vintage typewriter" loading="lazy"><figcaption>Typed keepsakes</figcaption></figure>
+    <figure><img src="img/stationery.jpg" alt="A poem typed on Concierge Poetry stationery" loading="lazy"><figcaption>On keepsake stationery</figcaption></figure>
+    <figure class="wide"><img src="img/typing.jpg" alt="A poem being typed on a vintage typewriter" loading="lazy"><figcaption>Every poem typed by hand on a vintage typewriter</figcaption></figure>
+  </div>
+
+  <form id="poemForm" action="https://formspree.io/f/mrerpkvo" method="POST">
+    <input type="hidden" name="_subject" value="New local poem request">
+    <input type="hidden" name="request_type" value="Local poem (Facebook page)">
+    <p class="hp"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+
+    <h2>Request your <em>poem</em></h2>
+
+    <div class="row">
+      <div><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+    </div>
+    <label for="phone">Phone <small>(optional, for local pickup or delivery)</small></label>
+    <input id="phone" name="phone" type="tel" autocomplete="tel">
+
+    <label for="for">Who is the poem for?</label>
+    <input id="for" name="poem_for" placeholder="My mom, my partner, myself, my dog..." required>
+
+    <label for="occasion">Occasion</label>
+    <select id="occasion" name="occasion">
+      <option>Just because</option>
+      <option>Birthday</option>
+      <option>Anniversary or love</option>
+      <option>Holiday gift</option>
+      <option>Thank you</option>
+      <option>Wedding or engagement</option>
+      <option>In memory of someone</option>
+      <option>A pet</option>
+      <option>Something else</option>
+    </select>
+
+    <label for="story">Tell me the story</label>
+    <textarea id="story" name="story" required placeholder="Names, memories, inside jokes, places, how they make you feel. The more you share, the more personal your poem."></textarea>
+
+    <label>How would you like your poem?</label>
+    <div class="choices">
+      <label class="choice"><input type="radio" name="format" value="Typed keepsake, local pickup" checked><span>Typed keepsake, pickup<small>Typed on my vintage typewriter on keepsake paper. Pick it up in Carlsbad Village</small></span></label>
+      <label class="choice bottle"><input type="radio" name="format" value="Poem in a bottle ($100)"><span>Poem in a bottle &nbsp;<em class="gold">$100</em><small>Your poem typed, rolled and sealed in a glass bottle. A keepsake from the sea. Pickup, or add delivery for +$20</small></span></label>
+      <label class="choice"><input type="radio" name="format" value="Typed keepsake, delivered (+$20)"><span>Typed keepsake, delivered &nbsp;<em class="gold">+$20</em><small>Hand delivered anywhere in North County, up to San Clemente</small></span></label>
+    </div>
+    <div id="bottleWrap" style="display:none">
+      <label for="bottleDelivery">Poem in a bottle delivery</label>
+      <select id="bottleDelivery" name="bottle_delivery">
+        <option>Local pickup in Carlsbad Village</option>
+        <option>Deliver it (+$20, North County up to San Clemente)</option>
+      </select>
+    </div>
+    <div id="addressWrap" style="display:none">
+      <label for="address">Delivery address</label>
+      <input id="address" name="delivery_address" autocomplete="street-address" placeholder="Street, city">
+    </div>
+
+    <label for="when">Need it by a certain date? <small>(optional)</small></label>
+    <input id="when" name="needed_by" type="date">
+
+    <div id="priceWrap">
+    <label>Choose your poem</label>
+    <div class="prices">
+      <label class="price"><input type="radio" name="amount" value="$20" checked><span>$20</span></label>
+      <label class="price"><input type="radio" name="amount" value="$40"><span>$40</span></label>
+      <label class="price"><input type="radio" name="amount" value="$50"><span>$50</span></label>
+      <label class="price"><input type="radio" name="amount" value="Pay what you want"><span>Pay what<br>you want<br><small style="font-size:11px;font-style:normal">from $10</small></span></label>
+    </div>
+    <div id="customWrap" style="display:none">
+      <label for="custom">Your amount <small>($10 minimum)</small></label>
+      <input id="custom" name="custom_amount" type="number" min="10" step="1" inputmode="numeric" placeholder="$10 or more">
+    </div>
+    </div>
+    <p class="note">Payment is made when you send your request. I start writing as soon as it comes through.</p>
+
+    <button type="submit" id="submitBtn">Send my request</button>
+    <div class="err" id="err" role="alert"></div>
+  </form>
+
+  <div class="thanks" id="thanks">
+    <h2>One last <em>step</em></h2>
+    <p class="lede">Your story is in good hands. Complete your payment below and I'll start writing.</p>
+    <div class="total" id="total"></div>
+    <a class="pay" id="payLink" href="https://venmo.com/ryanashleythepoet" target="_blank" rel="noopener">Pay with Venmo</a>
+    <p class="note">Venmo: @ryanashleythepoet<br>Please include your name in the note.</p>
+  </div>
+
+  <footer>Ryan Ashley &middot; poet for 25 years &middot; <a href="https://www.conciergepoetry.com">conciergepoetry.com</a></footer>
+</main>
+<script>
+  const form = document.getElementById('poemForm');
+  form.addEventListener('change', () => {
+    const fmt = form.querySelector('input[name="format"]:checked').value;
+    const bottle = fmt.startsWith('Poem in a bottle');
+    const bottleDel = bottle && document.getElementById('bottleDelivery').value.startsWith('Deliver');
+    const del = fmt.includes('delivered') || bottleDel;
+    document.getElementById('priceWrap').style.display = bottle ? 'none' : 'block';
+    document.getElementById('bottleWrap').style.display = bottle ? 'block' : 'none';
+    form.querySelectorAll('input[name="amount"]').forEach(r => r.disabled = bottle);
+    document.getElementById('addressWrap').style.display = del ? 'block' : 'none';
+    document.getElementById('address').required = del;
+    const amt = form.querySelector('input[name="amount"]:checked').value;
+    const pwyw = amt === 'Pay what you want' && !bottle;
+    document.getElementById('customWrap').style.display = pwyw ? 'block' : 'none';
+    document.getElementById('custom').required = pwyw;
+  });
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = document.getElementById('submitBtn');
+    const err = document.getElementById('err');
+    err.textContent = '';
+    btn.disabled = true; btn.textContent = 'Sending...';
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        headers: {'Accept': 'application/json'},
+        body: new FormData(form)
+      });
+      if (!res.ok) throw new Error();
+      const fd = new FormData(form);
+      const fmt = fd.get('format') || '';
+      let total;
+      if (fmt.startsWith('Poem in a bottle')) {
+        total = 100 + ((fd.get('bottle_delivery') || '').startsWith('Deliver') ? 20 : 0);
+      } else {
+        const amt = fd.get('amount') || '$20';
+        total = amt === 'Pay what you want' ? Math.max(10, Math.round(Number(fd.get('custom_amount')) || 10)) : Number(amt.replace('$',''));
+        if (fmt.includes('delivered')) total += 20;
+      }
+      document.getElementById('total').textContent = '$' + total;
+      const note = 'Poem for ' + (fd.get('name') || '');
+      document.getElementById('payLink').href = 'https://venmo.com/ryanashleythepoet?txn=pay&amount=' + total + '&note=' + encodeURIComponent(note);
+      form.style.display = 'none';
+      document.getElementById('thanks').style.display = 'block';
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    } catch (_) {
+      err.textContent = 'Something went wrong. Please try again in a moment.';
+      btn.disabled = false; btn.textContent = 'Send my request';
+    }
+  });
+</script>
+</body>
+</html>
