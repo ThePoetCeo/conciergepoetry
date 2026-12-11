@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Order a Poem · Ryan Ashley, Typewriter Poet</title>
+<title>Thank You · Ryan Ashley, Typewriter Poet</title>
 <meta name="robots" content="noindex, follow">
-<meta name="description" content="A poem, typed on a vintage typewriter, written just for you. Pick one, pay with Venmo, and tell me who it's for.">
+<meta name="description" content="Thank you for your poem. Leave a tip, and meet Ryan Ashley, the typewriter poet behind Concierge Poetry.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -20,7 +20,6 @@
     --line:#d9cfc2;
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
   body{
     margin:0;
     background:var(--cream);
@@ -34,71 +33,38 @@
   img{display:block;width:100%;height:auto}
   a{color:inherit}
   h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;color:var(--wine);margin:0;line-height:1.1}
-  h1{font-size:48px;font-style:italic}
-  h2{font-size:34px;font-style:italic;margin-bottom:14px}
+  h1{font-size:46px;font-style:italic}
+  h2{font-size:32px;font-style:italic;margin-bottom:12px}
   p{margin:0 0 14px}
   .center{text-align:center}
   .muted{color:var(--muted)}
   .label{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
-  section{padding:44px 0}
+  section{padding:40px 0}
   .rule{border:0;border-top:1px solid var(--line);margin:0}
 
-  /* top bar */
   .top{padding:14px 0;border-bottom:1px solid var(--line);background:var(--paper)}
   .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px}
   .top a{text-decoration:none;color:var(--wine);font-weight:600}
   .top img{width:auto;height:40px}
 
-  /* hero */
-  .hero{padding:38px 0 8px;text-align:center}
+  .hero{padding:40px 0 10px;text-align:center}
   .hero p{font-size:19px;max-width:440px;margin:14px auto 0}
 
-  /* poem choices */
-  .choices{list-style:none;margin:22px 0 0;padding:0}
-  .choices li{margin:0 0 14px}
-  .choice{
-    display:flex;align-items:center;justify-content:space-between;gap:16px;
-    text-decoration:none;background:var(--paper);
-    border:2px solid var(--wine);border-radius:10px;padding:16px 18px;
-  }
-  .choice:active{background:#f0e6df}
-  .choice .t{font-size:20px;font-weight:700;color:var(--ink);line-height:1.25}
-  .choice .d{display:block;font-size:16px;font-weight:400;color:var(--muted);margin-top:2px}
-  .choice .p{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:700;color:var(--wine);white-space:nowrap}
-  .note{font-size:16px;color:var(--muted);margin-top:6px;text-align:center}
+  .tip{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:24px 16px;text-align:center}
+  .tip h2{font-size:28px;margin-bottom:6px}
+  .tipbtns{display:flex;gap:10px;justify-content:center;margin-top:16px}
+  .tipbtns a{flex:1;max-width:100px;text-decoration:none;border:2px solid var(--wine);color:var(--wine);font-weight:700;font-size:20px;padding:12px 0;border-radius:10px;background:var(--paper)}
+  .tipbtns a.solid{background:var(--wine);color:#fff}
 
-  /* buttons */
   .btn{
     display:block;text-align:center;text-decoration:none;font-weight:700;font-size:18px;
     background:var(--wine);color:#fff;border-radius:10px;padding:16px 20px;margin:0 0 12px;
   }
   .btn.ghost{background:transparent;color:var(--wine);border:2px solid var(--wine)}
 
-  /* steps */
-  .steps{counter-reset:s;list-style:none;margin:0 0 26px;padding:0}
-  .steps li{counter-increment:s;position:relative;padding:0 0 14px 48px;font-size:19px}
-  .steps li::before{
-    content:counter(s);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;
-    background:var(--wine);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:17px;
-  }
-
-  /* delivery */
-  .rows{list-style:none;margin:0;padding:0}
-  .rows li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:18px}
-  .rows a{text-decoration:none;display:flex;justify-content:space-between;gap:12px;width:100%}
-  .rows .p{font-weight:700;color:var(--wine)}
-
-  /* about */
   .framed{border:1px solid var(--line);padding:8px;background:var(--paper);margin:0 0 22px}
   .sig{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:30px;color:var(--wine);margin:0}
 
-  /* tip */
-  .tip{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:22px 16px;text-align:center}
-  .tip h2{font-size:28px;margin-bottom:6px}
-  .tipbtns{display:flex;gap:10px;justify-content:center;margin-top:14px}
-  .tipbtns a{flex:1;max-width:90px;text-decoration:none;border:2px solid var(--wine);color:var(--wine);font-weight:700;font-size:20px;padding:12px 0;border-radius:10px}
-
-  /* back to main site */
   .main{background:var(--wine);color:#fff;text-align:center;padding:40px 0}
   .main h2{color:#fff;font-size:30px}
   .main p{color:#f0e3e0}
@@ -113,83 +79,27 @@
 </head>
 <body>
 
-<div class="top">
+<div class="hero" style="padding-top:44px">
   <div class="wrap">
-    <img fetchpriority="high" src="logo.jpg" alt="Concierge Poetry">
-    <a href="/">Concierge Poetry home &rarr;</a>
+    <img src="logo.jpg" alt="Concierge Poetry" style="max-width:280px;margin:0 auto 26px;text-align:center">
+    <h1>Thank you for the poem.</h1>
+    <p>I hope it lands exactly where you needed it to.</p>
   </div>
 </div>
 
-<div class="hero">
-  <div class="wrap">
-    <h1>A poem, written just for you.</h1>
-    <p>Typed on a vintage typewriter by a real poet in Carlsbad. Pick one, pay with Venmo, then tell me who it's for.</p>
-  </div>
-</div>
-
-<section style="padding:6px 0 0">
+<section style="padding-top:12px">
   <div class="wrap">
     <div class="tip">
-      <div class="label">Already got a poem?</div>
-      <h2>Leave a tip</h2>
-      <p class="muted" style="margin:0">Thank you. It keeps the typewriter going.</p>
+      <div class="label">Leave a tip</div>
+      <h2>Keep the typewriter going</h2>
+      <p class="muted" style="margin:0">Every tip goes straight back into the work.</p>
       <div class="tipbtns">
-        <a href="https://venmo.com/ryanashleythepoet?txn=pay&amount=20&note=Poem%20tip">$20</a>
-        <a href="https://venmo.com/ryanashleythepoet?txn=pay&amount=35&note=Poem%20tip">$35</a>
-        <a href="https://venmo.com/ryanashleythepoet?txn=pay&amount=50&note=Poem%20tip">$50</a>
+        <a class="solid" href="https://venmo.com/ryanashleythepoet?txn=pay&amount=20&note=Tip">$20</a>
+        <a href="https://venmo.com/ryanashleythepoet?txn=pay&amount=35&note=Tip">$35</a>
+        <a href="https://venmo.com/ryanashleythepoet?txn=pay&amount=50&note=Tip">$50</a>
         <a href="https://venmo.com/u/ryanashleythepoet">Other</a>
       </div>
     </div>
-  </div>
-</section>
-
-<section id="order" style="padding-top:26px">
-  <div class="wrap">
-    <div class="label center">Step 1</div>
-    <h2 class="center">Choose your poem</h2>
-    <ul class="choices">
-      <li><a class="choice" href="https://venmo.com/ryanashleythepoet?txn=pay&amount=10&note=Digital%20poem">
-        <span class="t">Digital<span class="d">A photo of your typed poem, sent to your phone</span></span><span class="p">$10</span></a></li>
-      <li><a class="choice" href="https://venmo.com/ryanashleythepoet?txn=pay&amount=20&note=Printed%20poem">
-        <span class="t">Printed<span class="d">Printed and ready to frame</span></span><span class="p">$20</span></a></li>
-      <li><a class="choice" href="https://venmo.com/ryanashleythepoet?txn=pay&amount=50&note=Original%20typewritten%20poem">
-        <span class="t">Typewritten original<span class="d">The one and only, typed and signed</span></span><span class="p">$50</span></a></li>
-      <li><a class="choice" href="https://venmo.com/ryanashleythepoet?txn=pay&amount=60&note=Framed%20poem">
-        <span class="t">Framed<span class="d">Your original, framed and ready to give</span></span><span class="p">$60</span></a></li>
-      <li><a class="choice" href="https://venmo.com/ryanashleythepoet?txn=pay&amount=100&note=Poem%20in%20a%20bottle">
-        <span class="t">Poem in a bottle<span class="d">Rolled and sealed in glass with a cork</span></span><span class="p">$100</span></a></li>
-    </ul>
-    <p class="note">Tapping a poem opens Venmo (@ryanashleythepoet).</p>
-  </div>
-</section>
-
-<hr class="rule">
-
-<section id="after">
-  <div class="wrap">
-    <div class="label center">Step 2</div>
-    <h2 class="center">Then text me</h2>
-    <ol class="steps">
-      <li>Pay on Venmo using the poem you chose above.</li>
-      <li>Text me who it's for: a name, a memory, a feeling.</li>
-      <li>I type it and send it your way.</li>
-    </ol>
-    <a class="btn" href="sms:+16198278917">Text 619-827-8917</a>
-    <a class="btn ghost" href="mailto:poet@conciergepoetry.com?subject=Poem%20request">Email poet@conciergepoetry.com</a>
-  </div>
-</section>
-
-<hr class="rule">
-
-<section id="delivery">
-  <div class="wrap">
-    <div class="label">Printed, original, framed or bottle</div>
-    <h2>Delivery</h2>
-    <ul class="rows">
-      <li><span>Pick up in Carlsbad Village</span><span class="p">free</span></li>
-      <li><a href="https://venmo.com/ryanashleythepoet?txn=pay&amount=20&note=Delivery%20North%20County"><span>North County San Diego</span><span class="p">+$20</span></a></li>
-      <li><a href="https://venmo.com/ryanashleythepoet?txn=pay&amount=40&note=Delivery%20San%20Diego"><span>San Diego proper</span><span class="p">+$40</span></a></li>
-    </ul>
   </div>
 </section>
 
@@ -197,25 +107,45 @@
 
 <section id="about">
   <div class="wrap">
-    <div class="label">About the poet</div>
-    <h2>Why I do this</h2>
-    <img loading="lazy" decoding="async" class="framed" src="collage.jpg" alt="Ryan Ashley typing poems at hotels and events">
-    <p>I've been writing poems on a typewriter for 25 years. On sidewalks for strangers, and for guests at the St. Regis, the Ritz-Carlton, and Soho House.</p>
-    <p>After losing my mother, and then my dog Rio, I found that the only home I really know is this one: someone sits down, shares a piece of their story, and I hand them back a poem.</p>
-    <p>Every poem you order helps me keep doing it.</p>
+    <div class="label">Hi, I'm Ryan</div>
+    <h2>A typewriter poet</h2>
+    <img loading="lazy" decoding="async" class="framed" src="hero.jpg" alt="Ryan Ashley with his vintage typewriter">
+    <p>I've been writing poems on a typewriter for 25 years, on sidewalks for strangers and at some of the finest hotels and events in the world.</p>
+    <p>I write every poem for one person, from a few words and a real story. That's the whole idea.</p>
     <p class="sig">Ryan</p>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section id="concierge">
+  <div class="wrap">
+    <div class="label">Concierge Poetry</div>
+    <h2>Poetry for events and experiences</h2>
+    <p>Live typewriter poetry for hotels, weddings, galas, corporate events and brand activations. Every guest leaves with a poem written just for them.</p>
+    <a class="btn" href="/">Visit Concierge Poetry</a>
   </div>
 </section>
 
 <div class="main">
   <div class="wrap">
-    <div class="label" style="color:#e6d3a3">Hotels, weddings and events</div>
-    <h2>Want a poet at your event?</h2>
-    <p>I bring the typewriter to hotels, weddings, galas and brand activations. Every guest leaves with a poem written just for them.</p>
-    <a class="btn" href="/">Visit Concierge Poetry</a>
-    <p style="font-size:15px;margin:0">St. Regis · Ritz-Carlton · Soho House · Louis Vuitton · Ferragamo</p>
+    <img src="poettree-seal.webp" alt="The Poet Tree seal" style="width:90px;margin:0 auto 16px">
+    <div class="label" style="color:#e6d3a3">The Poet Tree</div>
+    <h2>Personalized poetry, the first of its kind</h2>
+    <p>A marketplace for personalized poems, from poets to the people who want them.</p>
+    <a class="btn" href="https://thepoettree.shop">Explore The Poet Tree</a>
   </div>
 </div>
+
+<section id="contact">
+  <div class="wrap center">
+    <div class="label">Want your own poem?</div>
+    <h2>Just reach out</h2>
+    <p>Email me or send a text, and tell me who it's for.</p>
+    <a class="btn" href="sms:+16198278917">Text 619-827-8917</a>
+    <a class="btn ghost" href="mailto:poet@conciergepoetry.com?subject=Poem%20request">Email poet@conciergepoetry.com</a>
+  </div>
+</section>
 
 <footer>
   <div class="wrap">
